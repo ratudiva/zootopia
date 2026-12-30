@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aquatic Habitat</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style-page/style-aquatic.css">
+</head>
+<body class="aquatic-page">
+
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="index.html">ZOOTOPIA</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="Tropical.html">Tropical</a></li>
+           <li class="nav-item"><a class="nav-link" href="Arid.html">Arid</a></li>
+            <li class="nav-item"><a class="nav-link" href="Polar.html">Polar</a></li>
+             <li class="nav-item"><a class="nav-link" href="Aquatic.html">Aquatic</a></li>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="aquatic-hero">
+    <div class="aquatic-hero-bg"></div>
+
+    <div class="aquatic-hero-content container">
+      <p class="aquatic-hero-label">Aquatic Habitat — Ocean (Lautan)</p>
+      <h1>Ocean</h1>
+      <p class="aquatic-hero-text">
+        Aquatic Habitat is a water-based environment that serves as a home to various organisms. This habitat is divided into freshwater environments, such as rivers and lakes, and marine environments, such as coastal areas and oceans. Animals living in this habitat have special adaptations, such as fins for swimming and gills for breathing.
+      </p>
+    </div>
+  </section>
+
+  <main class="aquatic-main">
+    <div class="container aquatic-main-inner">
+      <div class="row g-4">
+
+        <div class="col-lg-4">
+          <div class="aquatic-card aquatic-list-card">
+            <span class="aquatic-list-title">LIST ANIMALS</span>
+
+            <div class="animal-filter mt-3 mb-2">
+              <button class="filter-pill active" data-filter="all">Pisces</button>
+            </div>
+
+            <ul class="animal-list" id="animalList">
+              <li class="animal-list-item active" data-animal="belutlistrik" data-type="Pisces">
+                <span class="animal-name">Belut Listrik</span>
+                <span class="animal-latin">Electric Eel</span>
+              </li>
+
+              <li class="animal-list-item" data-animal="piranha" data-type="Pisces">
+                <span class="animal-name">Piranha Gigi Hitam</span>
+                <span class="animal-latin">Black Piranha</span>
+              </li>
+
+              <li class="animal-list-item" data-animal="marlin" data-type="Pisces">
+                <span class="animal-name">Marlin Biru</span>
+                <span class="animal-latin">Blue Marlin</span>
+              </li>
+
+              <li class="animal-list-item" data-animal="viper" data-type="Pisces">
+                <span class="animal-name">Ikan Viper</span>
+                <span class="animal-latin">Viperfish</span>
+              </li>
+
+              <li class="animal-list-item" data-animal="candiru" data-type="Pisces">
+                <span class="animal-name">Ikan Candiru</span>
+                <span class="animal-latin">Candiru</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <div class="aquatic-card aquatic-detail-card" id="animalDetail">
+            <div class="row g-3 align-items-center">
+              <div class="col-md-5">
+                <div class="animal-photo-wrapper">
+                  <img id="detailImage" class="animal-photo" src="Aquatic-img/BelutListrik.jpeg" alt="Belut Listrik">
+                </div>
+              </div>
+
+              <div class="col-md-7">
+                <h2 id="detailName" class="animal-detail-name">Belut Listrik</h2>
+                <p id="detailLatin" class="animal-detail-latin">Electric Eel</p>
+
+                <div class="animal-info-grid mt-3">
+                  <div><strong>Habitat:</strong> <span id="detailHabitat">Freshwater rivers, swamps, and tropical forests in South America.</span></div>
+                  <div><strong>Diet:</strong> <span id="detailDiet">Fish, shrimp, and small aquatic animals (carnivore).</span></div>
+                  <div><strong>Life Span:</strong> <span id="detailLifeSpan">Approximately 15 years.</span></div>
+                  <div><strong>Size:</strong> <span id="detailSize">Up to approximately 2.5 meters.</span></div>
+                  <div><strong>Category:</strong> <span id="detailCategory">Pisces (fish).</span></div>
+                </div>
+              </div>
+            </div>
+
+            <p id="detailDescription" class="animal-description mt-4">
+              The electric eel has a long, snake-like body and can generate electric shocks to hunt prey and protect itself.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center py-4 bg-dark text-white mt-5">
+    <p class="m-0">© 2026 ZOOTOPIA – Aquatic Habitat. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script-page/script-aquatic.js"></script>
+</body>
+</html>
