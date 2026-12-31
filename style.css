@@ -429,13 +429,3 @@ footer {
   font-size: 13px;
   color: #ffffff;
 }
-
-/* CENTER QUICK LINKS */
-.footer-box:nth-child(2) {
-  text-align: center;
-}
-
-.footer-box:nth-child(2) ul {
-  padding: 0;
-  margin: 0;
-}
